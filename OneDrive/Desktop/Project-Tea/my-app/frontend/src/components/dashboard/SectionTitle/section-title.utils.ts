@@ -1,0 +1,1 @@
+export const DEFAULT_TITLE_SIZE = "text-3xl";
